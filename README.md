@@ -10,4 +10,4 @@ Prévia em https://azeugral.github.io/alvaro-tattoo-se/ (noindex). Cliente: @alv
 - WhatsApp 55 79 99887-4053 (tirado do link da bio).
 
 ## Ferramentas
-`tools/prep.py` (imagens a partir de `_ref/`), `tools/logo.py` (selo vetorizado das páginas de flash).
+`tools/prep.py` (imagens a partir de `_ref/`), `tools/logo.py` (selo oficial `_ref/marca/selo-oficial.png` vetorizado).
